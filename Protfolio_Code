@@ -1,0 +1,42 @@
+<html>
+<head>
+<title>protfolio</title>
+</head>
+
+<body>
+
+<h1>SUBHASHITHA R</h1>
+<p>Web Developer | Student</p>
+
+<h2>About Me</h2>
+<p>
+Hello! I am a student learning web Development.
+I am a passionate programmer,
+I enjoy creating simple websites using HTML and CSS.
+</p>
+
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>Javascript (Basic)</li>
+</ul>
+
+<h2>projects</h2>
+<ul>
+<li>Personal Protfolio Website</li>
+<li>Online Food Odering System</li>
+<li>Simple Calculator</li>
+</ul>
+
+<p>Email:subhashitha@206gmail.com</p>
+<p>Phone: +91 6345926409</p>
+
+<p>GitHub:
+<a href="https://github.com/subhashitha" target="_blank">
+github.com/subhashitha
+</a>
+</p>
+
+</body>
+</html>
